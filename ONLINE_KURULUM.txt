@@ -1,0 +1,19 @@
+# Sahil Yolu – Mahalle ve çevrim içi paket
+
+## Dosyalar
+- `sahil_yolu_mahalle_online.html`: mahalle evleri, ev çarpışmaları ve çevrim içi istemci eklenmiş oyun.
+- `server.js`: oyuncu konumlarını birbirine aktaran WebSocket sunucusu.
+- `package.json`: sunucu bağımlılıkları.
+
+## Yerelde deneme
+1. Bilgisayarda Node.js kurulu olmalı.
+2. Bu klasörde terminal açıp `npm install` çalıştır.
+3. `npm start` ile sunucuyu başlat.
+4. Oyunu açıp sol alttaki Çevrim içi kutusuna `ws://localhost:8080` yaz ve Bağlan'a bas.
+
+Telefon başka bir cihazdaysa `localhost` yerine sunucunun erişilebilir adresi gerekir.
+
+## İnternete yayınlama
+Bu paket sunucu kodunu hazırlar; tek başına internete yayın yapmaz. Node.js/WebSocket destekleyen bir barındırma hizmetine `server.js` ve `package.json` yüklenmeli. Hizmetin verdiği güvenli WebSocket adresi (`wss://...`) oyundaki kutuya girilmeli. Ücretsiz planların uyku, trafik ve süre sınırları olabilir; sağlayıcı koşulları değişebilir.
+
+Not: Çok oyunculu prototip oyuncuların konumlarını gösterir. Hesap, oda, sohbet, kalıcı kayıt ve hile koruması henüz eklenmemiştir.
