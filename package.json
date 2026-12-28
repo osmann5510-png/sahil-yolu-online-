@@ -1,0 +1,13 @@
+{
+  "name": "sahil-yolu-multiplayer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sahil Yolu HTML oyunu için WebSocket çok oyunculu sunucusu",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
